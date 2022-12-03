@@ -25,6 +25,20 @@ you will also need to link the library like the following:
 ## Compiling WFB-NG
 
 
+git clone https://github.com/HefnySco/wifibroadcast.git
+
+
+`cd wifibroadcast`
+
+`make all`
+
+
+
+
+
+
+
+
 
 
 
