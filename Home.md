@@ -1,0 +1,30 @@
+# How to Install it
+
+In my scenario I will run it on wlan1 to keep wlan0 for debugging and ssh connection.
+I will also use RPI-ZeroW2
+
+## Prerequisites
+1. Install git
+`sudo apt install git`
+
+
+2. Install Sodium lib [https://doc.libsodium.org/installation](https://doc.libsodium.org/installation)
+
+downlaod code from [https://download.libsodium.org/libsodium/releases/](https://download.libsodium.org/libsodium/releases/) 
+
+compile code:
+
+`./configure`
+`make && make check`
+`sudo make install`
+
+you will also need to link the library like the following:
+
+`sudo ln -s /usr/local/lib/libsodium.so.23.3.0 /usr/lib/libsodium.so.23`
+
+## Compiling WFB-NG
+
+
+
+
+
