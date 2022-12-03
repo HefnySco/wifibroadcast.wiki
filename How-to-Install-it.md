@@ -3,7 +3,9 @@ In my scenario I will run it on wlan1 to keep wlan0 for debugging and ssh connec
 I will also use RPI-ZeroW2
 
 ## Prerequisites
-1. Install git
+
+1. Install
+`sudo apt-get install libpcap-dev`
 `sudo apt install git`
 
 
