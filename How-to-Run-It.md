@@ -9,7 +9,7 @@ On Drone Raspberry PI
 
 3. Run Transmitter
 
-`sudo ./wfb_tx -p 1 -u 5600 -K drone.key wlan1`
+`sudo ./wfb_tx -p 1 -u 5600 -K drone.key wlan1` 5
 
 
 ***
@@ -18,9 +18,8 @@ On GCS
 
 GCS can be a RPI or an ubuntu laptop.
 
-make_monitor_mode.sh  wlan1
 
-`sudo ./wfb_rx -p 1 -u 5600 -K drone.key wlan1`
+`sudo ./wfb_rx -p 1 -u 5600 -K drone.key wlan1`  5
 
 and open QGC you should see video.
 
