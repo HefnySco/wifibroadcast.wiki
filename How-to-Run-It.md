@@ -20,7 +20,7 @@ GCS can be a RPI or an ubuntu laptop.
 
 make_monitor_mode.sh  wlan1
 
-`sudo ./wfb_tx -p 1 -u 5600 -K drone.key wlan1`
+`sudo ./wfb_rx -p 1 -u 5600 -K drone.key wlan1`
 
 and open QGC you should see video.
 
@@ -29,3 +29,7 @@ and open QGC you should see video.
 
 
 
+## IMPORTANT:
+
+you need to run wfb_keygen to generate a key pair gs.key & drone.key.
+drone.key should be on RPI drone and gs.key should be in GCS
