@@ -1,4 +1,3 @@
-# How to Install it
 
 In my scenario I will run it on wlan1 to keep wlan0 for debugging and ssh connection.
 I will also use RPI-ZeroW2
