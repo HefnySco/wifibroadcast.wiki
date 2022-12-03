@@ -1,0 +1,17 @@
+On Drone Raspberry PI
+
+1. make wlan card in monitor mode.
+/home/pi/wfb-ng/scripts/make_monitor_mode.sh  wlan1
+
+2. stream video to port 5600 of RPI
+
+`raspivid -n -w 1280 -h 720 -b 1000000 -rot 180 -fps 15 -t 0 -o - | gst-launch-1.0 -v fdsrc ! h264parse ! rtph264pay  ! udpsink host=127.0.0.1 port=5600`
+
+3. Run Transmitter
+
+`sudo ./wfb_tx -p 1 -u 5600 -K drone.key wlan1`
+
+
+
+
+
