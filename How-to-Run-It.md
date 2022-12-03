@@ -12,6 +12,20 @@ On Drone Raspberry PI
 `sudo ./wfb_tx -p 1 -u 5600 -K drone.key wlan1`
 
 
+***
+
+On GCS 
+
+GCS can be a RPI or an ubuntu laptop.
+
+make_monitor_mode.sh  wlan1
+
+`sudo ./wfb_tx -p 1 -u 5600 -K drone.key wlan1`
+
+and open QGC you should see video.
+
+
+
 
 
 
