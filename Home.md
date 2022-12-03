@@ -15,12 +15,12 @@ downlaod code from [https://download.libsodium.org/libsodium/releases/](https://
 compile code:
 
 
-`./configure`
 
-`make && make check`
 
-`sudo make install`
-
+    ./configure
+    make && make check
+    sudo make install
+    
 
 
 you will also need to link the library like the following:
@@ -33,9 +33,34 @@ you will also need to link the library like the following:
 git clone https://github.com/HefnySco/wifibroadcast.git
 
 
-`cd wifibroadcast`
 
-`make all`
+
+    cd wifibroadcast
+    make all
+    
+
+## Installing GStramer
+
+### install a missing dependency
+
+` sudo apt-get install libx264-dev libjpeg-dev`
+
+   
+
+    sudo apt-get install libgstreamer1.0-dev \
+         libgstreamer-plugins-base1.0-dev \
+         libgstreamer-plugins-bad1.0-dev \
+         gstreamer1.0-plugins-ugly \
+         gstreamer1.0-tools \
+         gstreamer1.0-gl \
+         gstreamer1.0-gtk3 \
+		 gstreamer1.0-plugins-good \
+    	gstreamer1.0-plugins-bad \
+    	gstreamer1.0-libav
+
+
+
+
 
 
 
