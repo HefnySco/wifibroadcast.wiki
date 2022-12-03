@@ -14,9 +14,14 @@ downlaod code from [https://download.libsodium.org/libsodium/releases/](https://
 
 compile code:
 
+
 `./configure`
+
 `make && make check`
+
 `sudo make install`
+
+
 
 you will also need to link the library like the following:
 
