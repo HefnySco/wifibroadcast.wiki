@@ -36,7 +36,7 @@ git clone https://github.com/HefnySco/wifibroadcast.git
 
 
 
-    cd wifibroadcast
+    cd wfb-ng
     make all
     
 
